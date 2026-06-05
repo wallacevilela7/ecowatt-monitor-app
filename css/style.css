@@ -1,0 +1,264 @@
+:root {
+  --energia-primary: #4f8fbf;
+  --energia-primary-dark: #2f6690;
+  --energia-accent: #d99a3e;
+  --energia-ink: #1f2937;
+  --energia-muted: #6b7280;
+  --energia-bg: #f5f8fb;
+  --energia-band: #e9f2f9;
+  --energia-border: #d8e4ee;
+  --energia-surface: #fff;
+  --energia-soft: #fbfdff;
+  --energia-danger: #c95f67;
+}
+
+* {
+  letter-spacing: 0;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--energia-ink);
+  background: var(--energia-bg);
+}
+
+body.dark-mode {
+  --energia-primary: #7fb3d5;
+  --energia-primary-dark: #9cc7df;
+  --energia-accent: #e0b15f;
+  --energia-ink: #e6edf3;
+  --energia-muted: #a9b7c5;
+  --energia-bg: #111827;
+  --energia-band: #1b2a3a;
+  --energia-border: #2d4054;
+  --energia-surface: #17212f;
+  --energia-soft: #1d2938;
+  --energia-danger: #f08a92;
+}
+
+.navbar {
+  background: #2f6690;
+}
+
+body.dark-mode .navbar {
+  background: #0d1b2a;
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.page-shell {
+  padding: 24px 0 40px;
+}
+
+.page-title {
+  font-size: clamp(1.7rem, 2.4vw, 2.4rem);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.page-subtitle {
+  color: var(--energia-muted);
+  max-width: 920px;
+}
+
+.metric-card,
+.content-card,
+.equipment-card {
+  background: var(--energia-surface);
+  border: 1px solid var(--energia-border);
+  border-radius: 8px;
+  box-shadow: 0 8px 22px rgba(31, 41, 55, 0.05);
+}
+
+body.dark-mode .metric-card,
+body.dark-mode .content-card,
+body.dark-mode .equipment-card {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.metric-card {
+  min-height: 132px;
+  padding: 18px;
+}
+
+.metric-label {
+  color: var(--energia-muted);
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.metric-value {
+  color: var(--energia-primary-dark);
+  font-size: 1.65rem;
+  font-weight: 700;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.metric-note {
+  color: var(--energia-muted);
+  font-size: 0.84rem;
+  margin-top: 8px;
+}
+
+.content-card {
+  padding: 18px;
+}
+
+.section-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--energia-primary);
+  --bs-btn-border-color: var(--energia-primary);
+  --bs-btn-hover-bg: var(--energia-primary-dark);
+  --bs-btn-hover-border-color: var(--energia-primary-dark);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--energia-primary-dark);
+  --bs-btn-border-color: var(--energia-primary);
+  --bs-btn-hover-bg: var(--energia-primary);
+  --bs-btn-hover-border-color: var(--energia-primary);
+}
+
+.badge-soft {
+  color: var(--energia-primary-dark);
+  background: var(--energia-band);
+  border: 1px solid var(--energia-border);
+}
+
+.chart-box {
+  position: relative;
+  min-height: 280px;
+}
+
+.chart-fallback {
+  display: none;
+  color: var(--energia-muted);
+  padding: 14px;
+  border: 1px dashed var(--energia-border);
+  border-radius: 8px;
+  background: var(--energia-soft);
+}
+
+.tip-item,
+.alert-item,
+.history-item {
+  border-left: 4px solid var(--energia-primary);
+  background: var(--energia-soft);
+  padding: 12px 14px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.alert-item {
+  border-left-color: var(--energia-danger);
+}
+
+.app-footer {
+  color: var(--energia-muted);
+  border-top: 1px solid var(--energia-border);
+  padding: 18px 0;
+  background: var(--energia-surface);
+}
+
+.table thead th {
+  white-space: nowrap;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.empty-state {
+  color: var(--energia-muted);
+  background: var(--energia-surface);
+  border: 1px dashed var(--energia-border);
+  border-radius: 8px;
+  padding: 18px;
+  text-align: center;
+}
+
+.theme-toggle {
+  min-width: 116px;
+  border-color: rgba(255, 255, 255, 0.72);
+  color: #fff;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus {
+  color: #14324a;
+  background: #e9f2f9;
+  border-color: #e9f2f9;
+}
+
+body.dark-mode .table {
+  --bs-table-color: var(--energia-ink);
+  --bs-table-bg: transparent;
+  --bs-table-border-color: var(--energia-border);
+  --bs-table-striped-color: var(--energia-ink);
+  --bs-table-hover-color: var(--energia-ink);
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+  color: var(--energia-ink);
+  background-color: #111827;
+  border-color: var(--energia-border);
+}
+
+body.dark-mode .form-control::placeholder {
+  color: #7f8fa0;
+}
+
+body.dark-mode .btn-outline-secondary {
+  color: var(--energia-ink);
+  border-color: var(--energia-muted);
+}
+
+body.dark-mode .text-muted {
+  color: var(--energia-muted) !important;
+}
+
+.report-text {
+  white-space: pre-line;
+  line-height: 1.65;
+}
+
+@media print {
+  .navbar,
+  .no-print,
+  .app-footer {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  .content-card,
+  .metric-card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .page-shell {
+    padding-top: 18px;
+  }
+
+  .metric-card {
+    min-height: auto;
+  }
+
+  .table-responsive {
+    font-size: 0.9rem;
+  }
+}
